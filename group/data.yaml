@@ -124,6 +124,8 @@ join:
   - 'See <a href="https://dpfried.github.io/prospective.html">Daniel''s page for prospective students, postdocs, and interns</a> for whether we are recruiting this cycle and how to apply.'
 
 news:
+  - date: "November 2026"
+    text: '<a href="https://zorazrw.github.io/">Zora</a> selected for <b><a href="https://risingstars.cs.washington.edu/">Rising Stars in EECS</a></b>.'
   - date: "October 2026"
     text: 'Daniel named an <b><a href="https://www.schmidtsciences.org/ai2050-fellows-2026-announcement/">AI2050 Early Career Fellow</a></b> by Schmidt Sciences.'
   - date: "October 2026"
